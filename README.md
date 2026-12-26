@@ -1,1 +1,1 @@
-# Git vazifa
+GitHub'da qo'shilgan qator
